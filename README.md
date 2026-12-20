@@ -1,16 +1,36 @@
-## Hi there 👋
+### Hi, I'm Peter D. Hart, PhD 👋
 
-<!--
-**peterdhart/peterdhart** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Quantitative Methodologist | Psychometrics, Biometrics & Open-Science R Software**
 
-Here are some ideas to get you started:
+I develop transparent, zero-dependency **R Shiny** tools and interactive data-visualization workflows designed to uncover hidden subgroup bias, measurement error, and rater drift in behavioral, clinical, and health research.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Open-Science Reliability & Agreement Suite
+
+| Software Tool | Domain & Purpose | Live Web App | Zenodo Archive |
+| :--- | :--- | :--- | :--- |
+| **[`LoAapp`](https://github.com)** | Continuous method comparison, subgroup Bland-Altman Limits of Agreement (LoA), proportional bias, `ICC(2,1)`/`ICC(3,1)`, `SEM`, `MDC95`, and Lin's `CCC` | [Launch App](https://posit.cloud) | [![DOI](https://zenodo.org)](https://doi.org) |
+| **[`CatAgreeApp`](https://github.com)** | Pairwise ($R=2$) and multi-rater ($R \ge 3$) categorical subgroup agreement, 2-way mosaic plots, Gwet's `AC1`/`AC2`, weighted $\kappa$, Krippendorff's $\alpha$, and symmetry testing | [Launch App](https://posit.cloud) | [![DOI](https://zenodo.org)](https://doi.org) |
+
+---
+
+### Quick Local Launch in RStudio (Privacy-First Mode)
+Researchers working with confidential or HIPAA-protected clinical data can run either dashboard 100% locally on their own machine with zero external data transmission:
+
+```r
+install.packages(c("shiny", "plotly"))
+
+# Continuous Subgroup Bland-Altman & Reliability Analyzer
+shiny::runGitHub("LoAapp", "peterdhart")
+
+# Categorical Subgroup Agreement & Mosaic Analyzer
+shiny::runGitHub("CatAgreeApp", "peterdhart")
+```
+
+---
+
+### Research Focus & Methods
+* **Subgroup Psychometrics & Measurement Error:** Identifying demographic, clinical, and contextual moderators masked by aggregate reliability coefficients.
+* **Interactive Statistical Graphics:** Translating complex variance decompositions, proportional bias diagnostics, and contingency residuals into browser-based visual tools.
+* **Reproducible Base-R Computing:** Engineering transparent statistical engines verified against reference CRAN packages (`irrCAC`, `psych`, `vcd`) without heavy dependency chains.
