@@ -11,7 +11,7 @@ I develop transparent, zero-dependency **R Shiny** tools and interactive data-vi
 | Software Tool | Domain & Purpose | Live Web App | Zenodo Archive |
 | :--- | :--- | :--- | :--- |
 | **[`LoAapp`](https://github.com)** | Continuous method comparison, subgroup Bland-Altman Limits of Agreement (LoA), proportional bias, `ICC(2,1)`/`ICC(3,1)`, `SEM`, `MDC95`, and Lin's `CCC` | [Launch App](https://peterhart-loaapp.share.connect.posit.cloud) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25342567.svg)](https://doi.org/10.5281/zenodo.25342567) |
-| **[`CatAgreeApp`](https://github.com)** | Pairwise ($R=2$) and multi-rater ($R \ge 3$) categorical subgroup agreement, 2-way mosaic plots, Gwet's `AC1`/`AC2`, weighted $\kappa$, Krippendorff's $\alpha$, and symmetry testing | [Launch App](https://posit.cloud) | [![DOI](https://zenodo.org)](https://doi.org) |
+| **[`CatAgreeApp`](https://github.com)** | Pairwise ($R=2$) and multi-rater ($R \ge 3$) categorical subgroup agreement, 2-way mosaic plots, Gwet's `AC1`/`AC2`, weighted $\kappa$, Krippendorff's $\alpha$, and symmetry testing | [Launch App](https://peterhart-catagreeapp.share.connect.posit.cloud) | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25348445.svg)](https://doi.org/10.5281/zenodo.25348445) |
 
 ---
 
