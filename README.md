@@ -1,6 +1,6 @@
 ### Hi, I'm Peter D. Hart, PhD 👋
 
-**Quantitative Methodologist | Psychometrics, Biometrics, Health Science & Open-Science R Software**
+**Quantitative Methodologist | Psychometrics, Biometrics, Health Sciences & Open-Science R Software**
 
 I develop transparent, zero-dependency **R Shiny** tools and interactive data-visualization workflows designed to uncover hidden subgroup bias, measurement error, and rater drift in behavioral, clinical, and health research.
 
